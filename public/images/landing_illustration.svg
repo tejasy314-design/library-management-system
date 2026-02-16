@@ -1,0 +1,65 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="800" height="600" fill="#F8FAFC"/>
+    
+    <!-- Floor -->
+    <path d="M0 400L800 400L800 600L0 600Z" fill="#E2E8F0"/>
+    
+    <!-- Large Window Background -->
+    <rect x="100" y="50" width="600" height="300" fill="#BFDBFE"  fill-opacity="0.3"/>
+    <line x1="100" y1="150" x2="700" y2="150" stroke="white" stroke-width="4"/>
+    <line x1="100" y1="250" x2="700" y2="250" stroke="white" stroke-width="4"/>
+    <line x1="300" y1="50" x2="300" y2="350" stroke="white" stroke-width="4"/>
+    <line x1="500" y1="50" x2="500" y2="350" stroke="white" stroke-width="4"/>
+
+    <!-- Bookshelves -->
+    <!-- Shelf 1 (Left) -->
+    <rect x="50" y="150" width="180" height="350" rx="4" fill="#4F46E5"/>
+    <rect x="60" y="160" width="160" height="10" fill="#4338CA"/>
+    <rect x="60" y="240" width="160" height="10" fill="#4338CA"/>
+    <rect x="60" y="320" width="160" height="10" fill="#4338CA"/>
+    <rect x="60" y="400" width="160" height="10" fill="#4338CA"/>
+    
+    <!-- Books on Shelf 1 -->
+    <rect x="70" y="170" width="20" height="70" fill="#A5B4FC" rx="1"/>
+    <rect x="95" y="180" width="15" height="60" fill="#C7D2FE" rx="1"/>
+    <rect x="115" y="175" width="25" height="65" fill="#818CF8" rx="1"/>
+    <rect x="75" y="250" width="15" height="70" fill="#FCA5A5" rx="1"/>
+    <rect x="95" y="260" width="20" height="60" fill="#FDA4AF" rx="1"/>
+    <rect x="120" y="255" width="25" height="65" fill="#F43F5E" rx="1"/>
+
+    <!-- Shelf 2 (Back Right - Isometric-ish) -->
+    <path d="M600 200 L750 200 L750 450 L600 450 Z" fill="#6366F1"/>
+    <path d="M600 200 L620 180 L770 180 L750 200 Z" fill="#4F46E5"/> <!-- Top -->
+    <path d="M750 200 L770 180 L770 430 L750 450 Z" fill="#4338CA"/> <!-- Side -->
+    
+    <!-- Main Character / Person Reading -->
+    <!-- Beanbag chair -->
+    <ellipse cx="400" cy="420" rx="70" ry="50" fill="#FCD34D"/>
+    <ellipse cx="400" cy="410" rx="60" ry="40" fill="#F59E0B"/>
+    
+    <!-- Person Body -->
+    <path d="M380 360 Q400 340 420 360 L440 420 L360 420 Z" fill="#1F2937"/>
+    <!-- Head -->
+    <circle cx="400" cy="340" r="25" fill="#FCA5A5"/>
+    <rect x="380" y="345" width="40" height="20" fill="#111827" rx="4"/> <!-- Hair -->
+    
+    <!-- Book held -->
+    <rect x="370" y="380" width="60" height="40" fill="#E5E7EB" transform="rotate(-10 400 400)"/>
+    
+    <!-- Decorative Plant -->
+    <rect x="680" y="420" width="60" height="60" fill="#B45309" rx="4"/>
+    <path d="M710 420 L710 300" stroke="#059669" stroke-width="6"/>
+    <ellipse cx="710" cy="300" rx="40" ry="20" fill="#10B981"/>
+    <ellipse cx="680" cy="340" rx="30" ry="15" fill="#34D399" transform="rotate(-20)"/>
+    <ellipse cx="740" cy="340" rx="30" ry="15" fill="#34D399" transform="rotate(20)"/>
+
+    <!-- Floating UI Elements (Tech feel) -->
+    <rect x="500" y="100" width="80" height="50" fill="white" fill-opacity="0.8" rx="8" stroke="#6366F1" stroke-width="2"/>
+    <line x1="510" y1="115" x2="570" y2="115" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+    <line x1="510" y1="130" x2="550" y2="130" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+    
+    <circle cx="580" cy="100" r="12" fill="#F472B6"/>
+    <text x="580" y="105" text-anchor="middle" font-size="14" fill="white" font-weight="bold">!</text>
+
+</svg>
